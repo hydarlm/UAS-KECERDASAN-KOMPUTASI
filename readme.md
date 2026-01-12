@@ -22,7 +22,7 @@ pip install pandas
 ### 3. Jalankan Program
 
 ```bash
-python tugas2.py
+python DecisionTree.py
 ```
 
 ## 📊 Output Program
